@@ -1,0 +1,1 @@
+#header{dock:top}#header,#info{text-align:center;width:100%;background:orange;color:#000}Button:focus{text-style:bold}#board,RadioSet{align:center middle}#board{height:auto;margin:1}.cell{min-height:1;margin:0;padding:0}.radio{background:0 #fff;layout:horizontal;border:0;width:1fr;margin:0 2}RadioSet{padding:1 0 0}
